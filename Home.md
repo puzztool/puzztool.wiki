@@ -23,15 +23,15 @@ Or replace launch.json with your desired file.
 ## Developing against local changes to puzzle-lib (or other NPM dependencies)
 Dependencies in NPM modules must be checked in and pushed to those projects before they can go live in this project (the frontend).  You can write code against your changes before the NPM package is pushed, however:
 1. cd to the directory of the project with the dependency (puzztool)
-2. Run "npm link /path/to/puzzle-lib/root/directory" (or replace puzzle-lib with the dependency you're altering)
+2. Run ``npm link /path/to/puzzle-lib/root/directory`` (or replace puzzle-lib with the dependency you're altering)
 
 ## Integrating PR Feedback
 To amend a commit:
 1. Make your changes 
-2. git commit --amend
-3. git pish -f
+2. ``git commit --amend``
+3. ``git push -f``
 
 To locally squash your changes prior to submitting:
-1. git fetch --all
-2. git rebase -i origin/master
-3. git push -f
+1. ``git fetch --all``
+2. ``git rebase -i origin/master``
+3. ``git push -f``
