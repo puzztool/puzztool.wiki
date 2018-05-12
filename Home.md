@@ -29,9 +29,9 @@ Dependencies in NPM modules must be checked in and pushed to those projects befo
 To amend a commit:
 1. Make your changes 
 2. ``git commit --amend``
-3. ``git push -f``
+3. ``git push -f <remote> <branch>``
 
 To locally squash your changes prior to submitting:
 1. ``git fetch --all``
 2. ``git rebase -i origin/master``
-3. ``git push -f``
+3. ``git push -f <remote> <branch>``
