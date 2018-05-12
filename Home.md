@@ -15,7 +15,9 @@ This allows you to do "git pull" to get the latest changes while doing "git push
 If a file should never be uploaded to git, put it in .gitignore.  
 
 There may be files in the repository (such as IDE settings for editors like VSCode) where it's useful to have global defaults checked into the repository, but also useful to make local changes you don't want to check in.  To avoid accidentally checking in such changes, run
+
 ``git update-index --assume-unchanged .vscode/launch.json
+
 Or replace launch.json with your desired file.
 
 ## Developing against local changes to puzzle-lib (or other NPM dependencies)
