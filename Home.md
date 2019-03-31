@@ -35,3 +35,6 @@ To locally squash your changes prior to submitting:
 1. ``git fetch --all``
 2. ``git rebase -i origin/master``
 3. ``git push -f <remote> <branch>``
+
+## Updating the version number
+npm version <major/minor/patch> -m "%s release"
