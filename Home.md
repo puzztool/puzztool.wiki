@@ -7,7 +7,7 @@ This wiki contains information useful to the development of puzztool.  Tips and 
 
 ## Useful remotes
 You often want to get the latest changes from master but push to your fork.  To do that, create remotes:
-1. ``git remote set-url origin https://github.com/beckbria/puzztool.git``
+1. ``git remote set-url origin https://github.com/puzztool/puzztool.git``
 2. ``git remote set-url <yourname> https://github.com/<yourname>/puzztool.git``
 This allows you to do ``git pull`` to get the latest changes while doing ``git push <yourname> <branchname>`` to push your changes to the server
 
